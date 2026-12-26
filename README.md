@@ -4,7 +4,6 @@
 ![OOP](https://img.shields.io/badge/OOP-Principles-blue?style=for-the-badge)
 ![Console](https://img.shields.io/badge/Type-Console%20App-success?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
-
 ---
 ### 📌 Project Overview
 A **Java-based console application** designed to manage a pharmacy’s inventory of medications and process patient prescriptions.  
@@ -18,7 +17,6 @@ The system demonstrates strong Object-Oriented Programming principles while prov
 - Add multiple medications to a single prescription
 - View complete inventory and prescription records
 - Input validation to prevent invalid stock operations
-
 ---
 
 ### 🛠️ Technologies Used
